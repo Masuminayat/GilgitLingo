@@ -1,0 +1,26 @@
+=== WORD LIST ===
+Headers: ['ID', 'Category', 'English', 'Urdu', 'Burushaski (Roman Script)', 'Burushaski Audio File Name', 'Burushaski Audio Recorded?', 'Shina (Roman Script)', 'Shina Audio File Name', 'Shina Audio Recorded?', 'Difficulty', 'Notes / Literal Meaning']
+Row 2: (1, 'Question Words', 'What', '┌®█îÏº', 'besan', 'burushaski_word_0001', 'Yes', 'Coming Soon', None, 'No', 'Basic', "EXAMPLE ROW ÔÇö Buru 'besan' = what. Replace or keep as reference; keep filling from row 3 onward.")
+Row 3: (2, 'Greetings & Basics', 'Hello', 'Ïº┘äÏ│┘äÏº┘à Ï╣┘ä█î┌®┘à', 'Assalam-o-alikum', 'burushaski_word_0002', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 4: (3, 'Greetings & Basics', 'Goodbye', 'Ï«Ï»Ïº Ï¡Ïº┘üÏ©', 'Khuda Hafiz', 'burushaski_word_0003(1)', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 5: (4, 'Greetings & Basics', 'Yes', 'Ï¼█î █üÏº┌║', 'awa', 'burushaski_word_0003(2)', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 6: (5, 'Greetings & Basics', 'No', '┘å█ü█î┌║', 'beya', 'burushaski_word_0004', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 7: (6, 'Greetings & Basics', 'Please', 'Ï¿Ï▒Ïº█ü ┘à█üÏ▒Ï¿Ïº┘å█î', 'hayehaye', 'burushaski_word_0005', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 8: (7, 'Greetings & Basics', 'Thank you', 'Ï┤┌®Ï▒█î█ü', 'juu gor', 'burushaski_word_0006', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 9: (8, 'Greetings & Basics', 'Sorry', '┘àÏ╣Ïº┘ü ┌®█îÏ¼█î█Æ', 'maaf ar eti', 'burushaski_word_0007', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 10: (9, 'Greetings & Basics', 'Excuse me', '┘àÏ╣Ï░Ï▒Ï¬', 'aer dish atena', 'burushaski_word_0008', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 11: (10, 'Greetings & Basics', 'Welcome', 'Ï«┘êÏ┤ Ïó┘àÏ»█îÏ»', 'khush amdid', 'burushaski_word_0009', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+Row 12: (11, 'Greetings & Basics', 'Good morning', 'ÏÁÏ¿Ï¡ Ï¿Ï«█îÏ▒', 'suba manimi', 'burushaski_word_0010', 'Yes', 'Coming Soon', None, 'No', 'Basic', None)
+
+=== PHRASE LIST ===
+Headers: ['ID', 'Category', 'English', 'Urdu', 'Burushaski (Roman Script)', 'Burushaski Word-by-Word Breakdown', 'Burushaski Audio File Name', 'Burushaski Audio Recorded?', 'Shina (Roman Script)', 'Shina Word-by-Word Breakdown', 'Shina Audio File Name', 'Shina Audio Recorded?', 'Difficulty', 'Notes']
+Row 2: (1, 'Small Talk / Requests', 'What are you doing?', 'Ï¬┘à ┌®█îÏº ┌®Ï▒ Ï▒█ü█Æ █ü┘êÏƒ', 'une besan acho', 'une = you, besan = what, acho = are you doing', 'burushaski_Phrase_0001', 'Yes', 'Coming Soon', None, None, 'No', 'Advanced', 'EXAMPLE ROW ÔÇö shows the expected format, including word-by-word breakdown.')
+Row 3: (2, 'Greetings', 'What is your name?', 'Ïó┘¥ ┌®Ïº ┘åÏº┘à ┌®█îÏº █ü█ÆÏƒ', 'une goik besan bila', 'une = you, goik = name, besan', 'burushaski_Phrase_0002', 'Yes', 'Coming Soon', None, None, 'No', 'Advanced', None)
+Row 4: (3, 'Greetings', 'My name is ___.', '┘à█îÏ▒Ïº ┘åÏº┘à ___ █ü█Æ█ö', 'jaa ayek ____ bila', 'jaa = my, ayek = name, bila =  is', 'burushaski_Phrase_0003', 'Yes', 'Coming Soon', None, None, 'No', 'Advanced', None)
+Row 5: (4, 'Greetings', 'How are you?', ' ┌®█îÏ│█Æ █ü█î┌║Ïƒ', 'bemaibaa', 'bemaiba = how are you', 'burushaski_Phrase_0004', 'Yes', 'Coming Soon', None, None, 'No', 'Advanced', None)
+Row 6: (5, 'Greetings', 'I am fine.', '┘à█î┌║ ┘╣┌¥█î┌® █ü┘ê┌║█ö', 'jay theek ba', 'jay = I, theek = fine, ba = am', 'burushaski_Phrase_0005', 'Yes', 'Coming Soon', None, None, 'No', 'Advanced', None)
+Row 7: (6, 'Greetings', 'Nice to meet you.', 'Ïó┘¥ Ï│█Æ ┘à┘ä ┌®Ï▒ Ï«┘êÏ┤█î █ü┘êÏª█î█ö', 'une ka dok numa khushi manimi', 'une = you, dok = meet, khushi manimi = nice', 'burushaski_Phrase_0006', 'Yes', 'Coming Soon', None, None, 'No', 'Advanced', None)
+Row 8: (7, 'Greetings', 'Where are you from?', 'Ïó┘¥ ┌®█üÏº┌║ Ï│█Æ █ü█î┌║Ïƒ', 'unn amlum baa?', 'unn = you, amlum = from where, baa = are', 'burushaski_Phrase_0007', 'Yes', 'Coming Soon', None, None, 'No', 'Advanced', None)
+
+Word count: 208
+Phrase count: 75

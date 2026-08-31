@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_primary">#F7F5F0</color>
+    <color name="icon_background">#D3E8EF</color>
+    <color name="background_dark">#12181B</color>
+    <color name="primary_light">#1D4E63</color>
+    <color name="primary_dark">#8FC5DA</color>
+    <color name="accent_terracotta">#C97B3E</color>
+</resources>

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "441816139006",
+    "firebase_url": "https://gilgitlingo-default-rtdb.firebaseio.com",
+    "project_id": "gilgitlingo",
+    "storage_bucket": "gilgitlingo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441816139006:android:8f9a2c9ebb17f52fdd51af",
+        "android_client_info": {
+          "package_name": "com.gilgitlingo.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "441816139006-2a9o8ff5e5ajgl6ae72co3b512s0fgie.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjpXWY4P4w9LFi1pKXKIsIRe_o1I7TVWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "441816139006-2a9o8ff5e5ajgl6ae72co3b512s0fgie.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

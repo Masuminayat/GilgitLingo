@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Circle background clip area -->
+    <path
+        android:fillColor="#1D4E63"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- Rising Sun -->
+    <path
+        android:fillAlpha="0.85"
+        android:fillColor="#C97B3E"
+        android:pathData="M54,45.36m-19.44,0a19.44,19.44 0,1 1,38.88 0a19.44,19.44 0,1 1,-38.88 0" />
+
+    <!-- Back Peak -->
+    <path
+        android:fillAlpha="0.65"
+        android:fillColor="#1D4E63"
+        android:pathData="M5.4,102.6 L41.04,30.24 L77.76,102.6 Z" />
+
+    <!-- Back Peak Snow -->
+    <path
+        android:fillColor="#EDEAE3"
+        android:pathData="M41.04,30.24 L47.52,47.52 L34.56,47.52 Z" />
+
+    <!-- Main Alpine Peak -->
+    <path
+        android:fillColor="#1D4E63"
+        android:pathData="M34.56,102.6 L73.44,19.44 L103.68,102.6 Z" />
+
+    <!-- Main Peak Snow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73.44,19.44 L84.24,41.04 L62.64,41.04 Z" />
+
+    <!-- Foreground Glacial Ridge -->
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#1D4E63"
+        android:pathData="M0,102.6 L27,81 L59.4,91.8 L91.8,77.76 L108,102.6 L108,108 L0,108 Z" />
+
+</vector>

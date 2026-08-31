@@ -1,0 +1,4 @@
+Word Categories: ['Adjectives', 'Body Parts', 'Colors', 'Directions & Places', 'Emergency & Medical', 'Family', 'Food & Drink', 'Greetings & Basics', 'Money & Shopping', 'Nature', 'Numbers', 'Pronouns', 'Question Words', 'Time & Days', 'Verbs', 'Weather']
+Phrase Categories: ['Accommodation', 'Dining', 'Greetings', 'Market / Bargaining', 'Medical / Emergency', 'Navigation', 'Small Talk / Requests', 'Travel / Transport']
+Total words: 208
+Total phrases: 75

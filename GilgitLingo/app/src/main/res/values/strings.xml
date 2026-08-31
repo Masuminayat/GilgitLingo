@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GilgitLingo</string>
+    <string name="app_tagline">Indigenous Languages of Gilgit-Baltistan</string>
+    
+    <!-- Navigation Tabs -->
+    <string name="tab_phrasebook">Phrasebook</string>
+    <string name="tab_quiz">Quiz</string>
+    <string name="tab_contribute">Contribute</string>
+    <string name="tab_profile">Profile</string>
+    <string name="tab_review">Review</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="display_name">Display Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="continue_as_guest">Continue without an account</string>
+    <string name="sign_in_prompt">Sign in to sync your progress, take quizzes, and contribute words.</string>
+    <string name="password_strength_hint">Must be at least 6 characters</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    <string name="invalid_email">Please enter a valid email address</string>
+    <string name="reset_email_sent">Password reset email sent. Please check your inbox.</string>
+    
+    <!-- Phrasebook -->
+    <string name="search_hint">Search in English, Urdu, Burushaski...</string>
+    <string name="burushaski">Burushaski</string>
+    <string name="shina">Shina</string>
+    <string name="coming_soon">Coming Soon</string>
+    <string name="shina_coming_soon_title">Shina is on the way!</string>
+    <string name="shina_coming_soon_desc">We are actively recording native speakers across Gilgit-Baltistan. Want to help?</string>
+    <string name="help_contribute">Help Contribute</string>
+    <string name="words_count">%1$d Words</string>
+    <string name="phrases_count">%1$d Phrases</string>
+    <string name="entries_count">%1$d Entries</string>
+    <string name="favorites">Favorites</string>
+    <string name="no_favorites">No favorites saved yet</string>
+    <string name="all_categories">All</string>
+    <string name="word_breakdown">Word-by-word Breakdown</string>
+    
+    <!-- Quiz -->
+    <string name="quiz_hub">Practice &amp; Quiz</string>
+    <string name="select_category_to_quiz">Pick a category to test your knowledge</string>
+    <string name="best_score">Best: %1$d/%2$d</string>
+    <string name="question_counter">Question %1$d of %2$d</string>
+    <string name="quiz_complete">Quiz Completed!</string>
+    <string name="points_earned">+%1$d Points</string>
+    <string name="streak_maintained">%1$d Day Streak 🔥</string>
+    <string name="try_again">Try Again</string>
+    <string name="back_to_quizzes">Back to Quizzes</string>
+    <string name="what_is_the_meaning">What does this mean?</string>
+    <string name="correct_feedback">Correct! Great job! 🎉</string>
+    <string name="incorrect_feedback">Incorrect. The right meaning is \"%1$s\"</string>
+
+    <!-- Contribute -->
+    <string name="contribute_title">Community Contributions</string>
+    <string name="contribute_intro">Help preserve and grow indigenous Gilgit-Baltistan languages for your community.</string>
+    <string name="approved_counter">%1$d words &amp; phrases approved so far</string>
+    <string name="submit_new">Submit a Word or Phrase</string>
+    <string name="type_word">Word</string>
+    <string name="type_phrase">Phrase</string>
+    <string name="category_label">Category</string>
+    <string name="suggest_new_category">Suggest a new category...</string>
+    <string name="english_label">English</string>
+    <string name="urdu_label">Urdu</string>
+    <string name="burushaski_roman_label">Burushaski (Roman script)</string>
+    <string name="breakdown_label">Word-by-word Breakdown (optional)</string>
+    <string name="record_audio">Record Pronunciation (Max 15s)</string>
+    <string name="recording">Recording...</string>
+    <string name="tap_to_record">Tap to record</string>
+    <string name="tap_to_stop">Tap to stop</string>
+    <string name="preview_recording">Preview Recording</string>
+    <string name="re_record">Re-record</string>
+    <string name="notes_label">Notes (Optional)</string>
+    <string name="submit_contribution">Submit Contribution</string>
+    <string name="contribution_submitted_title">Thank You!</string>
+    <string name="contribution_submitted_desc">Your contribution is now pending review by our language moderators. We will notify you once approved.</string>
+    <string name="my_contributions">My Contributions</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_approved">Approved</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="rejection_reason_prefix">Feedback: </string>
+    <string name="no_contributions_yet">You haven\'t submitted any contributions yet.</string>
+
+    <!-- Profile -->
+    <string name="total_points">Total Points</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="longest_streak">Longest Streak</string>
+    <string name="quiz_history">Quiz History</string>
+    <string name="offline_packs">Offline Downloads</string>
+    <string name="burushaski_pack">Burushaski Base Pack (Downloaded ~4.2MB)</string>
+    <string name="shina_pack">Shina Pack (Coming Soon)</string>
+    <string name="review_contributions">Review Contributions</string>
+    <string name="pending_reviews_badge">%1$d Pending</string>
+    <string name="about_app">About GilgitLingo</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="delete_account">Delete Account</string>
+
+    <!-- Admin Review -->
+    <string name="admin_review_title">Moderation Dashboard</string>
+    <string name="pending_tab">Pending (%1$d)</string>
+    <string name="history_tab">Recently Reviewed</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="reject_reason_prompt">Enter reason for rejection (optional):</string>
+    <string name="no_pending_reviews">No pending contributions to review!</string>
+    <string name="contribution_approved_success">Contribution approved &amp; merged into community database.</string>
+    <string name="contribution_rejected_success">Contribution rejected.</string>
+    <string name="default_web_client_id">441816139006-2a9o8ff5e5ajgl6ae72co3b512s0fgie.apps.googleusercontent.com</string>
+</resources>
